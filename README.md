@@ -49,6 +49,10 @@ I'm a backend-focused software engineer currently building robust fintech system
 Create projects, configure agents with custom prompts, upload files for context, and chat with your AI agents.
 `Django` `Groq AI` `LLM Agents`
 
+**🔹 CompeteAI**
+Self-hosted competitor intelligence: track websites, store snapshots, detect meaningful changes, and optionally generate AI summaries/battlecards with your own keys.
+`Django` `React` `Celery` `Self-Hosted`
+
 **🔹 Image Similarity Library**
 Lightweight Java utility leveraging BK-Tree indexing and perceptual hashing for rapid visual data deduplication.
 `Java` `BK-Tree` `Perceptual Hashing`
